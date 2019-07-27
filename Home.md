@@ -8,3 +8,13 @@ https://uw-gac.github.io/topmed_workshop_2018/pc-relate.html
 
 **Association tests**<br/>
 https://uw-gac.github.io/topmed_workshop_2018/association-tests.html
+
+
+Other resources:<br/>
+
+**Tools to manipulate VCF/BCF files**<br/>
+https://samtools.github.io/bcftools/bcftools.html
+
+
+
+
