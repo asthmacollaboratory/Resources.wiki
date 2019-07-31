@@ -9,7 +9,8 @@
 <br/>**IMPORTANT: The demo data in this workflow only contains < 500 markers and is provided for demonstrating the data formatting step only. High marker density is necessary to run a more accurate estimation on local ancestry. You may also use run the demo analysis distributed with the LAMPLD software.**<br/>
 
 ## Steps<br/>
-<br/>1. Merge reference and sample data (see global ancestry protocol)<br/>
+<br/>1. Merge reference and sample data<br/>
+See https://github.com/asthmacollaboratory/Resources/wiki/Estimate-global-ancestry-using-admixutre
 
 <br/>2. Remove AT/CG SNPs<br/>
 CODE
