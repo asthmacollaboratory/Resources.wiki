@@ -1,10 +1,11 @@
 ## What you need:<br/>
 - Reference population genotypes (reference data)<br/>
 - Sample population genotypes (your data/ sample data)<br/>
-- Admixure software (http://software.genetics.ucla.edu/admixture/download.html)<br/>
-- Sample data 
+- The Admixture software (http://software.genetics.ucla.edu/admixture/download.html)<br/>
+- Sample data
 
 ## Steps
+0. Download sample data and start your analysis in that directory
 1. Merge reference and sample data
 
 Keep common variants (MAF > 1%) that are common in both the reference and sample data using missingness filter. Adjust the --geno threshold based on the number of samples in reference and and sample data.
@@ -28,7 +29,8 @@ If error persists, remove the problematic variants:
 
 The pop file contains one column that indicates the ancestral population of each reference sample, each row represent one sample in the demo.merge.pruned.fam file. The order of sample must be the same as that in the demo.merge.pruned.fam file. Use '-' for non-reference samples. The pop file must has the same file prefix as the plink input file.
 
-<br/>4. Run admixutre
+<br/>4. Run admixutre<br/>
+If admixture is not in your PATH, replace admixture with the full path to the admixture executable.
 `nAnc=3`
 `admixture --supervised demo.merge.pruned.bed $nAnc`
 
