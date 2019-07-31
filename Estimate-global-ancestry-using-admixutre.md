@@ -26,11 +26,11 @@ If error persists, remove the problematic variants:
 
 <br/>3. Prepare the pop file for admixture. See demo.merge.pruned.pop
 
-The pop file contains one column that represent the ancestral popultion, each row represent the sample in the $outFpI.merge.pruned.fam file, use '-' for your sample. It must has the same file prefix as the plink input file.
+The pop file contains one column that indicates the ancestral population of each reference sample, each row represent one sample in the demo.merge.pruned.fam file. The order of sample must be the same as that in the demo.merge.pruned.fam file. Use '-' for non-reference samples. The pop file must has the same file prefix as the plink input file.
 
 <br/>4. Run admixutre
 `nAnc=3`
-`admixture --supervised $outFpI.merge.pruned.bed $nAnc`
+`admixture --supervised demo.merge.pruned.bed $nAnc`
 
 <br/>5. Plot admixutre
-Rscript bin/plot_admixutre.R
+`Rscript bin/plot_admixutre.R`
