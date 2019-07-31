@@ -30,3 +30,6 @@ The pop file contains one column that represent the ancestral popultion, each ro
 4. Run admixutre
 `nAnc=3`
 `admixture --supervised $outFpI.merge.pruned.bed $nAnc`
+
+5. Plot admixutre
+Rscript bin/plot_admixutre.R
