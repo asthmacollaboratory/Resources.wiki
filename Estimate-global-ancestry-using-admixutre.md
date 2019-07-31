@@ -23,5 +23,10 @@ If error persists, remove the problematic variants:
 `plink --bfile demo.merge --indep-pairwise 50 5 0.5 --make-bed --out demo.merge.2`
 `plink --bfile demo.merge --exclude demo.merge.2.prune.out --make-bed --out demo.merge.pruned`
 
-3. 
+3. Prepare the pop file for admixture. See demo.merge.pruned.pop
 
+The pop file contains one column that represent the ancestral popultion, each row represent the sample in the $outFpI.merge.pruned.fam file, use '-' for your sample. It must has the same file prefix as the plink input file.
+
+4. Run admixutre
+`nAnc=3`
+`admixture --supervised $outFpI.merge.pruned.bed $nAnc`
