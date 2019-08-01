@@ -12,6 +12,12 @@ https://uw-gac.github.io/topmed_workshop_2018/association-tests.html
 **Concepts and protocols for data quality control in genome-wide association study**<br/>
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3025522/
 
+**Estimate global ancestry using admixture**<br/>
+https://github.com/asthmacollaboratory/Resources/wiki/Estimate-global-ancestry-using-admixutre
+
+**Estimate local ancestry using LAMPLD**<br/>
+https://github.com/asthmacollaboratory/Resources/wiki/Estimate-local-ancestry-using-LAMPLD
+
 ***
 
 # Other resources<br/>
