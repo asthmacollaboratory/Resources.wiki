@@ -81,5 +81,6 @@ If convertLAMPLDout.pl is not found in your path, replace `convertLAMPLDout.pl` 
 `../bin/format_LAMPLD_dosage.sh $fpI`
 
 
-
+Credits:
+Bogdan Pasanius' Lab and Donglei Hu
 
