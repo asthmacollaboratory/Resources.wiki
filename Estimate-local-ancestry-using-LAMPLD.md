@@ -43,7 +43,7 @@ Remove the AT/CG SNPs using plink<br/>
 `Rscript ../bin/r_Format_LAMPLD_Ancestrals.R $fpI.xATCG.ref.phased demo.refNew.ceu.txt demo.refNew.yri.txt demo.refNew.nam.txt`
 
 <br/>7. Make sample genotype data in numeric format using the merged data from step 1 and reference allele from step 6.  Use “--keep” flag to format sample genotype data only so ancestral data are not included.<br/>
-`plink --bfile $fpI.xATCG.22  --keep demo.sampleNew.txt --a2-allele $fpI.xATCG.ref.phased.allele.22.txt --recode A --out $fpI.xATCG.sample.22`
+`plink --bfile $fpI.xATCG.22  --keep demo.sampleNew.txt --a1-allele $fpI.xATCG.ref.phased.allele.22.txt --recode A --out $fpI.xATCG.sample.22`
 
 <br/>8. Format the file from step 7 for LAMPLD (sample.hap)<br/>
 `sed '1d' $fpI.xATCG.sample.22.raw > temp1.txt`<br/>
