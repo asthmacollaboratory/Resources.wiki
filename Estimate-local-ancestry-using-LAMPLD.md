@@ -65,6 +65,7 @@ Remove the AT/CG SNPs using plink<br/>
 <br/>11. Format LAMPLD raw output using perl script available in LAMPLD package<br/>
 
 If convertLAMPLDout.pl is not found in your path, replace `convertLAMPLDout.pl` with the full path.<br/>
+In the long format file, each individual is represented by two lines. 0, 1 and 2 represents the ancestral populations used in the LAMPLD command line input. In our example, 0=ceu, 1=yri, 2=nam<br/>
 `perl convertLAMPLDout.pl $fpI.xATCG.LAMPLD.22 $fpI.xATCG.LAMPLD.long.22.txt`
 
 <br/>12. For 3 ancestral populations, replace the population label by numeric local ancestry<br/>
@@ -73,8 +74,8 @@ If convertLAMPLDout.pl is not found in your path, replace `convertLAMPLDout.pl` 
 `sed 's/2/0/g' temp2.txt > temp3.txt`<br/>
 `sed 's/9/1/g' temp3.txt > $fpI.xATCG.LAMPLD.ceu.22.txt`<br/>
 `sed 's/1/0/g' $fpI.xATCG.LAMPLD.long.22.txt > temp1.txt`<br/>
-`sed 's/2/1/g' temp1.txt > $fpI.xATCG.LAMPLD.yri.22.txt`<br/>
-`sed 's/2/0/g' $fpI.xATCG.LAMPLD.long.22.txt > $fpI.xATCG.LAMPLD.nam.22.txt`<br/>
+`sed 's/2/1/g' temp1.txt > $fpI.xATCG.LAMPLD.nam.22.txt`<br/>
+`sed 's/2/0/g' $fpI.xATCG.LAMPLD.long.22.txt > $fpI.xATCG.LAMPLD.yri.22.txt`<br/>
 `rm -rf temp*.txt`
 
 <br/>13. Format the file from step 12 into dosage file for each ancestry<br/>
